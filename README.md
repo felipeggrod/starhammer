@@ -7,7 +7,7 @@ A deckbuilding card game in our own grim, hand-painted sci-fi universe. Everythi
 - **Design notes:** [`docs/DESIGN.md`](docs/DESIGN.md)
 - **Using an AI assistant?** Point it at [`AGENTS.md`](AGENTS.md)
 
-![Bazaar-style screen mockup](docs/art/screen_bazaar.jpg)
+![Bazaar-style screen mockup](docs/art/screen_bazaar_b.jpg)
 
 ## Play the block-out
 

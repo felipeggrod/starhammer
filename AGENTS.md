@@ -41,6 +41,18 @@ From top to bottom:
 - Good examples: the four-legged cannon walker, the hunched alien with a sword, the insect carrying gas masks.
 - Bad examples from the same sheet: the skeleton dog and the generic blacksmith. Copy the sheet's finish, not those designs.
 
+### What is in `docs/art/`
+
+| File | What it shows |
+|---|---|
+| `style_reference.jpg` | The locked style |
+| `designs_a.jpg`, `designs_b.jpg` | Two takes on the same eight cards: bishop, golem, adept, king, hound, knight, drop pod, heart |
+| `designs_c.jpg` | New takes: rifleman (3), cantor (3), field surgeon (2) |
+| `screen_*.jpg` | The three layouts with the A designs |
+| `screen_*_b.jpg` | The same layouts with the B designs, plus the first rifleman, cantor and surgeon from C |
+
+No take has been picked yet. This folder can be ahead of the board.
+
 When you generate images, attach that file as the style reference. Don't feed the board's moodboards to image tools: they contain other people's art, and some of it forbids AI use.
 
 Keep names, symbols and unit designs our own. A familiar feeling is the goal, not copies of Warhammer, Magic, StarCraft or The Bazaar.
