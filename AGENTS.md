@@ -59,6 +59,8 @@ Keep names, symbols and unit designs our own. A familiar feeling is the goal, no
 
 ## The demo
 
+Live at https://felipeggrod.github.io/starhammer/. It does not update by itself: run `npm run deploy` after changing the demo.
+
 TypeScript and Vite, no framework. In `demo/`:
 
 | File | What it does |
@@ -76,6 +78,7 @@ npm run dev        # play it
 npm test           # check the rules
 npm run build      # type check and build
 node test/bot.ts   # check the difficulty after changing numbers
+npm run deploy     # update the live page (needs push access)
 ```
 
 A card needs an entry in `cards.ts` and a picture at `public/art/<id>.jpg`. For a card without a picture, add its id to `NO_ART` in `main.ts`. Special behaviour goes in `hooks`; see the existing cards for examples. Add `?seed=123` to the address to replay the same run.
