@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env*
+.claude/
+# Third-party reference images stay on the Figma board, not in this repo
+/moodboard/
+/figjam_text.txt
+# Full-size working files; smaller copies are in docs/art
+/concepts/
+# Same text as docs/DESIGN.md
+/design_doc.md
